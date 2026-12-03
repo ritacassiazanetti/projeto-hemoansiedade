@@ -54,44 +54,47 @@ Pontuação Total: 31
 
 
  
-| Nome do Campo | Tipo do Campo |
-| :--- | :--- |
-| `Titulo` | Texto com uma linha |
-| `NomePaciente` | Texto com uma linha |
-| `DataNascimento` | Data e Hora |
-| `Sexo` | Opção |
-| `DataAvaliacao` | Data e Hora |
-| `Pergunta1` | Texto com várias linhas |
-| `Resposta1` | Número |
-| `Pergunta2` | Texto com várias linhas |
-| `Resposta2` | Número |
-| `Pergunta3` | Texto com várias linhas |
-| `Resposta3` | Número |
-| `Pergunta4` | Texto com várias linhas |
-| `Resposta4` | Número |
-| `Pergunta5` | Texto com várias linhas |
-| `Resposta5` | Número |
-| `Pergunta6` | Texto com várias linhas |
-| `Resposta6` | Número |
-| `Pergunta7` | Texto com várias linhas |
-| `Resposta7` | Número |
-| `Pergunta8` | Texto com várias linhas |
-| `Resposta8` | Número |
-| `Pergunta9` | Texto com várias linhas |
-| `Resposta9` | Número |
-| `Pergunta10` | Texto com várias linhas |
-| `Resposta10` | Número |
-| `Pergunta11` | Texto com várias linhas |
-| `Resposta11` | Número |
-| `Pergunta12` | Texto com várias linhas |
-| `Resposta12` | Número |
-| `HoraAvaliacaoI` | Data e Hora |
-| `HoraAvaliacaoF` | Data e Hora |
-| `PontuacaoTotal` | Número |
-| `Modificado` | Data e Hora |
-| `Criado` | Data e Hora |
-| `Criado por` | Pessoa ou Grupo |
-| `Modificado por` | Pessoa ou Grupo |
+
+| Nome do Campo | Tipo do Campo | Obrigatória | Descrição Funcional |
+| :--- | :--- | :--- | :--- |
+| `ID` | Número (Auto-incremental) | Sim | Chave primária (PK) gerada automaticamente pelo SharePoint para identificar cada avaliação. |
+| `Titulo` | Texto com uma linha | Sim | Armazena o nome do instrumento de avaliação (*Inventário de Autoavaliação de Ansiedade para Pacientes em Hemodiálise*). |
+| `ChavePaciente` | Texto com uma linha | Não | Identificador único (FK) utilizado para vincular múltiplas avaliações ao mesmo paciente. |
+| `NomePaciente` | Texto com uma linha | Sim | Nome completo do paciente avaliado. |
+| `DataNascimento` | Data e Hora | Sim | Data de nascimento do paciente. |
+| `Sexo` | Texto com uma linha / Opção | Não | Sexo biológico ou gênero informado pelo paciente. |
+| `DataAvaliacao` | Data e Hora | Sim | Data em que a autoavaliação de ansiedade foi aplicada. |
+| `Pergunta1` | Texto com uma linha | Sim | Enunciado do item 1 (*"Você sente dificuldade para se concentrar?"*). |
+| `Resposta1` | Número | Sim | Pontuação atribuída à Pergunta 1 (nome interno: `ValorP1`). |
+| `Pergunta2` | Texto com uma linha | Sim | Enunciado do item 2 da escala de ansiedade. |
+| `Resposta2` | Número | Sim | Pontuação atribuída à Pergunta 2 (nome interno: `ValorP2`). |
+| `Pergunta3` | Texto com uma linha | Sim | Enunciado do item 3 da escala de ansiedade. |
+| `Resposta3` | Número | Sim | Pontuação atribuída à Pergunta 3 (nome interno: `ValorP3`). |
+| `Pergunta4` | Texto com uma linha | Sim | Enunciado do item 4 da escala de ansiedade. |
+| `Resposta4` | Número | Sim | Pontuação atribuída à Pergunta 4 (nome interno: `ValorP4`). |
+| `Pergunta5` | Texto com uma linha | Sim | Enunciado do item 5 da escala de ansiedade. |
+| `Resposta5` | Número | Sim | Pontuação atribuída à Pergunta 5 (nome interno: `ValorP5`). |
+| `Pergunta6` | Texto com uma linha | Sim | Enunciado do item 6 da escala de ansiedade. |
+| `Resposta6` | Número | Sim | Pontuação atribuída à Pergunta 6. |
+| `Pergunta7` | Texto com uma linha | Sim | Enunciado do item 7 (*"Você se sente preocupado(a) que a sua doença possa piorar a qualquer momento?"*). |
+| `Resposta7` | Texto com uma linha | Sim | Valor/pontuação atribuída à Pergunta 7 (armazenada como texto no SharePoint). |
+| `Pergunta8` | Texto com uma linha | Sim | Enunciado do item 8 (*"Você sente sua mente inquieta (muitos pensamentos)?"*). |
+| `Resposta8` | Número | Sim | Pontuação atribuída à Pergunta 8. |
+| `Pergunta9` | Texto com uma linha | Sim | Enunciado do item 9 (*"Você sente medo sem motivo?"*). |
+| `Resposta9` | Número | Sim | Pontuação atribuída à Pergunta 9. |
+| `Pergunta10` | Texto com uma linha | Sim | Enunciado do item 10 (*"Você sente medo de perder o controle ou entrar em crise?"*). |
+| `Resposta10` | Número | Sim | Pontuação atribuída à Pergunta 10. |
+| `Pergunta11` | Texto com uma linha | Sim | Enunciado do item 11 (*"Você sente muita dificuldade para relaxar?"*). |
+| `Resposta11` | Número | Sim | Pontuação atribuída à Pergunta 11. |
+| `Pergunta12` | Texto com várias linhas | Sim | Enunciado do item 12 (*"Você se sente impaciente e se estressa com os(as) outros(as) ao seu redor?"*). |
+| `Resposta12` | Texto com uma linha | Sim | Valor/pontuação atribuída à Pergunta 12 (armazenada como texto no SharePoint). |
+| `HoraAvaliacaoI` | Data e Hora | Não | Data e hora de início do preenchimento da autoavaliação. |
+| `HoraAvaliacaoF` | Data e Hora | Não | Data e hora de término do preenchimento da autoavaliação. |
+| `PontuacaoTotal` | Texto com uma linha | Não | Escore final somado das respostas da autoavaliação de ansiedade. |
+| `Modificado` | Data e Hora | Não | Metadado nativo do SharePoint com a data/hora da última alteração do registro. |
+| `Criado` | Data e Hora | Não | Metadado nativo do SharePoint com a data/hora de criação do registro. |
+| `Criado por` | Pessoa ou Grupo | Não | Metadado nativo do SharePoint com o usuário que criou o registro. |
+| `Modificado por` | Pessoa ou Grupo | Não | Metadado nativo do SharePoint com o usuário que realizou a última edição. |
 
 
 **Nota**: As colunas Modificado, Criado, Criado por e Modificado por são campos padrão gerados automaticamente pelo sistema do SharePoint.
