@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org)](https://doi.org/10.5281/zenodo.24841110)
+
 > [!NOTE]
 > **Nota sobre Crédito Institucional e Fomento:** A presença do logotipo do **CNPq** neste projeto atende a uma solicitação da idealizadora.
 >
